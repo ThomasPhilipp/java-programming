@@ -11,7 +11,7 @@ import java.util.Date;
 @Entity
 @Table(name = "products")
 @Data
-public class Product {
+public class EProduct {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -20,7 +20,7 @@ public class Product {
 
     @ManyToOne
     @JoinColumn(name = "category_id", nullable = false)
-    private ProductCategory category;
+    private EProductCategory category;
 
     @Column(name = "sku")
     private String sku;
@@ -35,12 +35,12 @@ public class Product {
     private BigDecimal unitPrice;
 
     @Column(name = "image_url")
-    private String iamgeUrl;
+    private String imageUrl;
 
     @Column(name = "active")
     private boolean active;
 
-    @Column(name = "unnits_in_stock")
+    @Column(name = "units_in_stock")
     private int unitsInStock;
 
     @Column(name = "date_created")

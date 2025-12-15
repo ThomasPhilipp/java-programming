@@ -7,10 +7,10 @@ import lombok.Setter;
 import java.util.Set;
 
 @Entity
-@Table(name = "product_category")
+@Table(name = "product_categories")
 @Getter
 @Setter
-public class ProductCategory {
+public class EProductCategory {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -24,6 +24,6 @@ public class ProductCategory {
     private String description;
 
     @OneToMany(cascade = CascadeType.ALL, mappedBy = "category")
-    private Set<Product> products;
+    private Set<EProduct> products;
 
 }
