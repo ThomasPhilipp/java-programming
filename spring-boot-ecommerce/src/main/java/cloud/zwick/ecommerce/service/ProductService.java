@@ -25,7 +25,17 @@ public class ProductService {
     }
 
     private Product map(EProduct e) {
-        return new Product(e.getId(), e.getSku(), e.getName(), e.getDescription(), e.getUnitPrice(), e.getImageUrl(), e.isActive(), e.getUnitsInStock(), e.getDateCreated(), e.getDateUpdated());
+        return new Product(
+                e.getId(),
+                e.getSku(),
+                e.getName(),
+                e.getDescription(),
+                e.getUnitPrice(),
+                e.getImageUrl(),
+                e.isActive(),
+                e.getUnitsInStock(),
+                e.getDateCreated(),
+                e.getDateUpdated());
     }
 
 }
